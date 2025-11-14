@@ -1,0 +1,15 @@
+https://iclr.cc/Conferences/2025/CallForPapers
+
+Key dates
+
+The planned dates are as follows (all times are UTC-12h, aka “Anywhere on Earth”):
+
+    Abstract submission: 11:59pm, Sept 27
+    Submission date: 11:59pm, Oct 1
+    Reviews released: Nov 12
+    Author/Reviewer Discussion: Nov 12-26
+    Author Last Day to Reply: Nov 27
+    Final decisions: Jan 22 2025
+
+Send 2D bin packing, with feedback from neurips and corl
+

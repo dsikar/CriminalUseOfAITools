@@ -1,0 +1,35 @@
+\documentclass{article} % For LaTeX2e
+\usepackage{iclr2025_conference,times}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{lipsum}
+
+
+\title{AI in the Shadows: A Systematic Review of the Criminal Exploitation of Artificial Intelligence in Cybercrime}
+
+\begin{abstract}
+The proliferation of advanced Artificial Intelligence (AI) has precipitated a paradigm shift in the cybersecurity landscape, leading to a dramatic escalation in AI-powered cybercrime. This survey examines the dual-use nature of AI, contrasting its malicious exploitation by criminal actors for offensive purposes with its application in developing sophisticated defensive countermeasures. A critical finding from recent threat intelligence indicates a significant trend, with projections suggesting that Large Language Model (LLM) generated malware could constitute 50\% of all cyber threats by 2025. Our methodology is grounded in a systematic literature review of over 100 academic papers and technical threat intelligence reports. The review identifies critical research gaps in the current literature, including a notable lack of empirical studies on the real-world usage patterns of criminal AI tools, limited research into LLM jailbreaking for malicious ends, the under-explored area of AI-driven synthetic identity fraud, and the mechanics of AI-powered social engineering. This paper contributes a comprehensive taxonomy of criminal AI tools and techniques, juxtaposed with an analysis of corresponding defensive AI strategies. By mapping the current threat landscape and highlighting these deficiencies, we provide a roadmap for future research to address the growing asymmetry between offensive and defensive AI capabilities.
+\end{abstract}
+
+\input{introduction.tex}
+
+\input{methodology.tex}
+
+\input{results.tex}
+
+\input{discussion.tex}
+
+\input{conclusion.tex}
+
+\bibliography{iclr2025_conference}
+\bibliographystyle{iclr2025_conference}
+
+%\appendix
+%\section{Appendix}
+%You may include other additional sections here.
+
+\end{document}
